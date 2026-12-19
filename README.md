@@ -62,6 +62,8 @@ The four models achieved the following test accuracies:
 The Dropout CNN achieved the highest test accuracy of **94.81%**, outperforming the other configurations.
 
 These results provided an opportunity to examine how different architectural choices and regularization techniques influence model performance.
+<img width="982" height="490" alt="image" src="https://github.com/user-attachments/assets/633badb7-a9f7-4ddd-9c2d-d6979cea3ee3" />
+
 
 ## Technologies & Tools
 
